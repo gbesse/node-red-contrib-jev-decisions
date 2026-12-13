@@ -45,3 +45,12 @@ Import `examples/decision-blocks-flow.json` into Node-RED 5.0.7. Configure the J
 Every successful message now includes `msg.decisionBlock = {schemaVersion:1, pack, rows:[{state,record}]}`. Save the serialized trace from output 1 as JSON and import it in Decision Workbench → Decision Review. Both outputs retain the trace, including fallback results. The embedded pack pins policy content/version; credentials never belong in a pack or a trace. Traces contain input data: keep them private unless intentionally shared.
 
 The package remains a native Node-RED addon; Decision Blocks is the reusable flow and review interchange, not another provider. Tests load the actual node and the shipped Function flow in Node-RED.
+
+
+## Mise à jour / Update / Actualización
+
+Le délai des décisions doit être un nombre entier de millisecondes compris entre 1 et 300 000.
+
+Validate decision timeouts against a bounded millisecond range.
+
+Validar tiempos de espera de decisión dentro de un rango acotado de milisegundos.
